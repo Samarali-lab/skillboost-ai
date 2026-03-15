@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.keystore
+*.jks
+
+# Gradle generated
+app/build/
+build/
+.gradle/
+
+# Android Studio
+*.iml
+.idea/
+out/
+
+# Model files (large binary files - user provides their own)
+*.gguf
+*.bin
+*.ggml

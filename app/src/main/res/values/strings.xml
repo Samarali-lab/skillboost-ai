@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkillBoost AI</string>
+
+    <!-- Navigation tabs -->
+    <string name="nav_resume">Resume</string>
+    <string name="nav_proposals">Proposals</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_solver">Solver</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Mode labels -->
+    <string name="mode_templates">Templates</string>
+    <string name="mode_ai">On-device AI</string>
+
+    <!-- Common UI -->
+    <string name="btn_generate">Generate</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_clear">Clear</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="empty_state_generate">Fill in the fields above and tap Generate.</string>
+    <string name="loading">Generating…</string>
+
+    <!-- AI disabled -->
+    <string name="ai_disabled_title">On-device AI not configured</string>
+    <string name="ai_disabled_message">Go to Settings → Model Setup to enable AI mode by selecting a local GGUF model file.</string>
+    <string name="go_to_settings">Go to Settings</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">Follow system</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_ai_section">On-device AI</string>
+    <string name="settings_ai_enable">Enable On-device AI</string>
+    <string name="settings_model_path">Model file path</string>
+    <string name="settings_model_setup_title">Model Setup Guide</string>
+    <string name="settings_model_setup_body">To enable on-device AI:\n\n1. Download a GGUF-format model (e.g. Phi-2, Llama-3-1B, Gemma-2B) from Hugging Face.\n2. Copy the .gguf file to your device storage.\n3. Enter the full path below (e.g. /sdcard/models/phi-2.gguf).\n4. Toggle \"Enable On-device AI\" above.\n\nThe app uses an llama.cpp-compatible adapter. Larger models require more RAM — models under 4 GB Q4 work well on most phones.</string>
+    <string name="settings_default_mode">Default generation mode</string>
+</resources>
